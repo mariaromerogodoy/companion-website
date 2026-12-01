@@ -1,6 +1,6 @@
 /* =========================================================
    Companion: case study
-   Palette: #5551FF  #BFBEFF  #E1DAD2  #A2A19F  #FFFFFF  #000000
+   Palette: #5551FF  #BFBEFF  #EDEDED  #A4A4A4  #FFFFFF  #000000
    Type:    Poppins
    ========================================================= */
 
@@ -43,8 +43,8 @@
 :root {
   --purple: #5551ff;
   --lilac: #bfbeff;
-  --sand: #dfdfdf;
-  --grey: #adadad;
+  --sand: #ededed;
+  --grey: #a4a4a4;
   --white: #ffffff;
   --black: #000000;
 
@@ -160,9 +160,6 @@ button {
 }
 .section {
   padding: clamp(110px, 15vw, 210px) 0;
-}
-.section-tight {
-  padding: clamp(70px, 9vw, 130px) 0;
 }
 .intro {
   margin-bottom: clamp(56px, 7vw, 100px);
@@ -533,36 +530,11 @@ button {
   color: var(--purple);
 }
 
-.meta {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 32px;
-  border-top: 1px solid var(--line);
-  padding-top: 32px;
-}
-.meta dt {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--purple);
-}
-.meta dd {
-  margin-top: 8px;
-  font-size: 16px;
-  line-height: 1.5;
-}
-@media (max-width: 760px) {
-  .meta {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
 /* =========================================================
    FILM (60-second motion graphic)
    ========================================================= */
 .reel {
-  padding: 0 0 clamp(110px, 14vw, 200px);
+  padding: clamp(70px, 9vw, 130px) 0 clamp(110px, 14vw, 200px);
 }
 .reel-head {
   text-align: center;
