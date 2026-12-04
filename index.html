@@ -249,7 +249,11 @@
             >
               <source src="assets/video/companion-film.mp4" type="video/mp4" />
             </video>
-            <button class="reel-play" type="button" aria-label="Play the Companion film with sound">
+            <button
+              class="reel-play"
+              type="button"
+              aria-label="Play the Companion film with sound"
+            >
               <span class="reel-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg>
               </span>
@@ -365,7 +369,7 @@
             </p>
             <div class="methods" data-reveal style="--d: 240ms">
               <span>Personas</span><span>Empathy map</span
-              ><span>User journey</span
+              ><span>User journey</span><span>User flow</span
               ><span>Competitive audit</span><span>Moodboard</span>
             </div>
           </header>
@@ -617,6 +621,195 @@
         </div>
       </section>
 
+      <!-- User flow -->
+      <section class="section" aria-label="User flow">
+        <div class="wrap userflow">
+          <div class="userflow-copy">
+            <h3 class="headline" data-reveal style="--d: 80ms">
+              One question<br />decides the path
+            </h3>
+            <p data-reveal style="--d: 160ms">
+              Everything starts with “Is this an emergency?” Emergencies go
+              straight to sharing your health history; everything else leads to
+              finding what you need, nearby.
+            </p>
+          </div>
+          <div class="flow-scroll" data-reveal="fade">
+            <svg
+              class="flow-svg flow-h"
+              viewBox="0 0 960 560"
+              role="img"
+              aria-label="User flow: Open app, then Is this an emergency? If yes, open emergency mode and share health history. If no, what do I need, find location, view nearby locations."
+            >
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 250ms"
+                d="M480 86 V170"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 600ms"
+                d="M370 208 H260"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 950ms"
+                d="M150 246 V330"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 600ms"
+                d="M480 246 V330"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 950ms"
+                d="M590 368 H700"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 1300ms"
+                d="M810 406 V474"
+              />
+              <text class="edge-label" x="300" y="196" style="--d: 800ms">
+                Yes
+              </text>
+              <text class="edge-label" x="494" y="294" style="--d: 800ms">
+                No
+              </text>
+
+              <g class="node start" style="--d: 0ms">
+                <rect x="370" y="10" width="220" height="76" rx="18" />
+                <text x="480" y="42">Open app</text>
+                <text x="480" y="66" style="font-size: 15px; opacity: 0.75">
+                  (homepage)
+                </text>
+              </g>
+              <g class="node" style="--d: 350ms">
+                <rect x="370" y="170" width="220" height="76" rx="18" />
+                <text x="480" y="202">Is this an</text>
+                <text x="480" y="226">emergency?</text>
+              </g>
+              <g class="node alert" style="--d: 700ms">
+                <rect x="40" y="170" width="220" height="76" rx="18" />
+                <text x="150" y="202">Open emergency</text>
+                <text x="150" y="226">mode</text>
+              </g>
+              <g class="node alert" style="--d: 1050ms">
+                <rect x="40" y="330" width="220" height="76" rx="18" />
+                <text x="150" y="362">Share health</text>
+                <text x="150" y="386">history</text>
+              </g>
+              <g class="node" style="--d: 700ms">
+                <rect x="370" y="330" width="220" height="76" rx="18" />
+                <text x="480" y="375">What do I need?</text>
+              </g>
+              <g class="node" style="--d: 1050ms">
+                <rect x="700" y="330" width="220" height="76" rx="18" />
+                <text x="810" y="375">Find location</text>
+              </g>
+              <g class="node" style="--d: 1400ms">
+                <rect x="700" y="474" width="220" height="76" rx="18" />
+                <text x="810" y="506">View nearby</text>
+                <text x="810" y="530">locations</text>
+              </g>
+            </svg>
+            <!-- vertical version for phones -->
+            <svg
+              class="flow-svg flow-v"
+              viewBox="0 0 400 606"
+              role="img"
+              aria-label="User flow: Open app, then Is this an emergency? If yes, open emergency mode and share health history. If no, what do I need, find location, view nearby locations."
+            >
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 250ms"
+                d="M200 76 V136"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 600ms"
+                d="M200 204 V246 H98 V290"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 600ms"
+                d="M200 204 V246 H302 V290"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 950ms"
+                d="M98 358 V410"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 950ms"
+                d="M302 358 V410"
+              />
+              <path
+                class="edge"
+                pathLength="1"
+                style="--d: 1300ms"
+                d="M302 478 V530"
+              />
+              <text class="edge-label" x="112" y="238" style="--d: 800ms">
+                Yes
+              </text>
+              <text class="edge-label" x="262" y="238" style="--d: 800ms">
+                No
+              </text>
+
+              <g class="node start" style="--d: 0ms">
+                <rect x="100" y="8" width="200" height="68" rx="16" />
+                <text x="200" y="38">Open app</text>
+                <text x="200" y="60" style="font-size: 13px; opacity: 0.75">
+                  (homepage)
+                </text>
+              </g>
+              <g class="node" style="--d: 350ms">
+                <rect x="100" y="136" width="200" height="68" rx="16" />
+                <text x="200" y="166">Is this an</text>
+                <text x="200" y="189">emergency?</text>
+              </g>
+              <g class="node alert" style="--d: 700ms">
+                <rect x="8" y="290" width="180" height="68" rx="16" />
+                <text x="98" y="320">Open emergency</text>
+                <text x="98" y="343">mode</text>
+              </g>
+              <g class="node alert" style="--d: 1050ms">
+                <rect x="8" y="410" width="180" height="68" rx="16" />
+                <text x="98" y="440">Share health</text>
+                <text x="98" y="463">history</text>
+              </g>
+              <g class="node" style="--d: 700ms">
+                <rect x="212" y="290" width="180" height="68" rx="16" />
+                <text x="302" y="330">What do I need?</text>
+              </g>
+              <g class="node" style="--d: 1050ms">
+                <rect x="212" y="410" width="180" height="68" rx="16" />
+                <text x="302" y="450">Find location</text>
+              </g>
+              <g class="node" style="--d: 1400ms">
+                <rect x="212" y="530" width="180" height="68" rx="16" />
+                <text x="302" y="560">View nearby</text>
+                <text x="302" y="583">locations</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
       <!-- ============ SOLUTION ============ -->
       <section class="section" id="solution" style="padding-bottom: 0">
         <div class="wrap">
@@ -641,6 +834,7 @@
                   loading="lazy"
                   decoding="async"
                 />
+                <span class="step-num">FEATURE 01</span>
                 <h3 class="headline">Compare it to what you know</h3>
                 <p>
                   Companion shows real photos and side-by-side comparisons of
@@ -664,6 +858,7 @@
                   loading="lazy"
                   decoding="async"
                 />
+                <span class="step-num">FEATURE 02</span>
                 <h3 class="headline">Know the local rules</h3>
                 <p>
                   Companion helps travelers navigate country-specific medication
@@ -688,6 +883,7 @@
                   loading="lazy"
                   decoding="async"
                 />
+                <span class="step-num">FEATURE 03</span>
                 <h3 class="headline">Your health passport</h3>
                 <p>
                   Companion keeps your medical records with you, in case you
@@ -1011,8 +1207,15 @@
                 >
                   <b>White</b>#FFFFFF
                 </div>
-                <div class="swatch" style="--d: 310ms; background: #ededed; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05)">
-                  <b>Sand</b>#EDEDED
+                <div
+                  class="swatch"
+                  style="
+                    --d: 310ms;
+                    background: #ededed;
+                    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+                  "
+                >
+                  <b>Light Grey</b>#EDEDED
                 </div>
                 <div class="swatch" style="--d: 380ms; background: #a4a4a4">
                   <b>Stone</b>#A4A4A4
@@ -1745,10 +1948,7 @@
     </main>
 
     <footer class="footer">
-      <p>
-        Companion is a student concept project by Maria Romero Godoy · Digital
-        Products, Startup Ideas · 2026
-      </p>
+      <p>Maria Romero Godoy</p>
       <a href="#top">Back to top ↑</a>
     </footer>
 
